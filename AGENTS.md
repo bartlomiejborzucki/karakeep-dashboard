@@ -140,3 +140,4 @@ in other languages; a proper i18n map is a welcome, separate change.
   rename that section to `## [X.Y.Z] - date`, bump `package.json`, merge, then push tag
   `vX.Y.Z` — `release.yml` creates the GitHub Release from the changelog section.
 - Never put secrets or API keys in the repo, fixtures, or `.npmrc`.
+- GitHub scanning: CodeQL code scanning runs in GitHub's default setup (no workflow file) on `master`, pull requests to it, and weekly; secret scanning blocks pushes containing secrets. Check open alerts with `gh api repos/bartlomiejborzucki/karakeep-dashboard/code-scanning/alerts` and `.../dependabot/alerts` before a release.
